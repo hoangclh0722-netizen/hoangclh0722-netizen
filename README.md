@@ -129,6 +129,14 @@ I enjoy turning ideas into smooth, fast and good-looking apps that run on both *
 
 ---
 
+## 🫰 Commit History
+
+<div align="center">
+<img src="./assets/snap.svg" width="100%" alt="commit history snap animation"/>
+</div>
+
+---
+
 <div align="center">
 
 <sub>✦ Building apps one screen at a time ✦</sub>
