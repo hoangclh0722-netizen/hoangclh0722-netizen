@@ -129,10 +129,10 @@ I enjoy turning ideas into smooth, fast and good-looking apps that run on both *
 
 ---
 
-## 🫰 Commit History
+## 🦇 Night Mode
 
 <div align="center">
-<img src="./assets/snap.svg" width="100%" alt="commit history snap animation"/>
+<img src="./assets/bats.svg" width="100%" alt="pixel bats flying across the moon"/>
 </div>
 
 ---
