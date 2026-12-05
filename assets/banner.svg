@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140c2b"/>
+      <stop offset="0.6" stop-color="#2a1650"/>
+      <stop offset="1" stop-color="#4b2a7a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f3e9ff"/>
+      <stop offset="1" stop-color="#c9a8ff"/>
+    </radialGradient>
+    <style>
+      .t{font-family:'Courier New',monospace;fill:#f1e6ff}
+      .chip{fill:#1d1238;stroke:#9b6bff;stroke-width:1.5}
+      .ct{font-family:'Courier New',monospace;font-size:13px;fill:#e2d3ff}
+      .star{fill:#fff;animation:tw 3s infinite ease-in-out}
+      @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="900" height="260" rx="14" fill="url(#sky)"/>
+  <!-- stars -->
+  <g>
+    <rect class="star" x="60" y="30" width="3" height="3"/>
+    <rect class="star" x="140" y="70" width="2" height="2" style="animation-delay:.6s"/>
+    <rect class="star" x="250" y="22" width="3" height="3" style="animation-delay:1.2s"/>
+    <rect class="star" x="610" y="40" width="2" height="2" style="animation-delay:.3s"/>
+    <rect class="star" x="690" y="90" width="3" height="3" style="animation-delay:1.8s"/>
+    <rect class="star" x="820" y="28" width="2" height="2" style="animation-delay:.9s"/>
+    <rect class="star" x="40" y="120" width="2" height="2" style="animation-delay:2.1s"/>
+    <rect class="star" x="860" y="130" width="2" height="2" style="animation-delay:1.5s"/>
+  </g>
+  <!-- moon + clouds -->
+  <circle cx="790" cy="62" r="30" fill="url(#moon)"/>
+  <circle cx="780" cy="54" r="5" fill="#d9c2ff"/>
+  <circle cx="800" cy="72" r="4" fill="#d9c2ff"/>
+  <g fill="#6c45b0" opacity=".7">
+    <rect x="700" y="86" width="120" height="10" rx="5"/>
+    <rect x="730" y="78" width="70" height="10" rx="5"/>
+  </g>
+  <!-- city skyline (pixel blocks) -->
+  <g fill="#1a0f33">
+    <rect x="0" y="200" width="60" height="60"/><rect x="55" y="175" width="40" height="85"/>
+    <rect x="95" y="190" width="50" height="70"/><rect x="140" y="160" width="35" height="100"/>
+    <rect x="175" y="205" width="60" height="55"/><rect x="660" y="185" width="45" height="75"/>
+    <rect x="700" y="160" width="40" height="100"/><rect x="740" y="195" width="55" height="65"/>
+    <rect x="795" y="170" width="45" height="90"/><rect x="840" y="200" width="60" height="60"/>
+  </g>
+  <g fill="#ffcc66" opacity=".85">
+    <rect x="62" y="185" width="4" height="4"/><rect x="80" y="200" width="4" height="4"/>
+    <rect x="150" y="172" width="4" height="4"/><rect x="160" y="195" width="4" height="4"/>
+    <rect x="710" y="175" width="4" height="4"/><rect x="725" y="205" width="4" height="4"/>
+    <rect x="805" y="185" width="4" height="4"/><rect x="820" y="210" width="4" height="4"/>
+  </g>
+  <!-- title box -->
+  <rect x="215" y="52" width="470" height="96" rx="8" fill="#1d1238" stroke="#b48cff" stroke-width="2"/>
+  <text x="450" y="44" text-anchor="middle" class="t" font-size="13" fill="#c9a8ff">&lt; hello, world! /&gt;</text>
+  <text x="450" y="98" text-anchor="middle" class="t" font-size="30" font-weight="bold" letter-spacing="2">CAO LÊ HUY HOÀNG</text>
+  <text x="450" y="128" text-anchor="middle" class="t" font-size="13" letter-spacing="3" fill="#c9a8ff">MOBILE APP DEVELOPER · CROSS-PLATFORM</text>
+  <!-- chips -->
+  <g>
+    <rect class="chip" x="208" y="168" width="110" height="26" rx="6"/><text class="ct" x="263" y="186" text-anchor="middle">📱 Flutter</text>
+    <rect class="chip" x="328" y="168" width="130" height="26" rx="6"/><text class="ct" x="393" y="186" text-anchor="middle">⚛ React Native</text>
+    <rect class="chip" x="468" y="168" width="100" height="26" rx="6"/><text class="ct" x="518" y="186" text-anchor="middle">🤖 Android</text>
+    <rect class="chip" x="578" y="168" width="110" height="26" rx="6"/><text class="ct" x="633" y="186" text-anchor="middle">🍎 iOS</text>
+  </g>
+  <g>
+    <rect class="chip" x="300" y="206" width="70" height="24" rx="6"/><text class="ct" x="335" y="223" text-anchor="middle">Dart</text>
+    <rect class="chip" x="380" y="206" width="70" height="24" rx="6"/><text class="ct" x="415" y="223" text-anchor="middle">Kotlin</text>
+    <rect class="chip" x="460" y="206" width="70" height="24" rx="6"/><text class="ct" x="495" y="223" text-anchor="middle">Swift</text>
+    <rect class="chip" x="540" y="206" width="60" height="24" rx="6"/><text class="ct" x="570" y="223" text-anchor="middle">TS</text>
+  </g>
+</svg>
