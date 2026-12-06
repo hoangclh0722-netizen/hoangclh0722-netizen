@@ -85,13 +85,16 @@ I enjoy turning ideas into smooth, fast and good-looking apps that run on both *
 <div align="center">
 
 <a href="https://github.com/Znoywho/Recolly">
-  <img src="./assets/project-recolly.svg" width="32%" alt="Recolly (team project)"/>
+  <img src="./assets/project-recolly.svg" width="48%" alt="Recolly (team project)"/>
 </a>
 <a href="https://github.com/hoangclh0722-netizen/gogoal">
-  <img src="./assets/project-1.svg" width="32%" alt="GoGoal"/>
+  <img src="./assets/project-1.svg" width="48%" alt="GoGoal"/>
 </a>
 <a href="https://github.com/hoangclh0722-netizen/Networking-in-Flutter-Chuong12">
-  <img src="./assets/project-2.svg" width="32%" alt="Recipe Finder"/>
+  <img src="./assets/project-2.svg" width="48%" alt="Recipe Finder"/>
+</a>
+<a href="https://github.com/hoangclh0722-netizen/BTVN">
+  <img src="./assets/project-btvn.svg" width="48%" alt="Mobile Labs (BTVN)"/>
 </a>
 
 </div>
@@ -131,6 +134,18 @@ Repo owned by [Lê Thiên Hạo (@Znoywho)](https://github.com/Znoywho), togethe
 - Demo app for *Networking in Flutter* (Flutter Apprentice, ch. 12)
 - Fetches real recipes from the **Spoonacular API** using **Chopper**
 - JSON models, error handling and loading states
+
+</details>
+
+<details>
+<summary><b>🧪 Mobile Labs (BTVN) — Weekly exercises</b></summary>
+
+Weekly homework for the *Mobile Programming* course, done in both native Android and Flutter.
+
+- **Kotlin + Jetpack Compose:** multi-screen apps with navigation, theming, list/detail screens
+- **Firebase:** Auth login, Firestore, Analytics, Crashlytics
+- **Networking:** REST API calls with Retrofit
+- **Flutter:** onboarding flow, todo app with repository pattern and categories
 
 </details>
 
