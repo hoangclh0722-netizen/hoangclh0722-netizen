@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1650"/><stop offset="1" stop-color="#160d2e"/></linearGradient></defs>
+  <rect width="420" height="300" rx="12" fill="url(#g)" stroke="#9b6bff" stroke-width="2"/>
+  <rect x="14" y="14" width="96" height="20" rx="4" fill="#7a3fd1"/>
+  <text x="62" y="28" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#e2d3ff">TEAM PROJECT</text>
+  <circle cx="380" cy="34" r="16" fill="#c9a8ff"/>
+  <!-- phone -->
+  <rect x="170" y="44" width="80" height="140" rx="12" fill="#1a0f33" stroke="#c9a8ff" stroke-width="3"/>
+  <rect x="180" y="62" width="60" height="100" rx="4" fill="#4b2a7a"/>
+  <rect x="188" y="70" width="44" height="8" rx="2" fill="#c9a8ff"/><rect x="188" y="84" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="200" y="84" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="212" y="84" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="224" y="84" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="188" y="96" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="200" y="96" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="212" y="96" width="8" height="8" rx="1" fill="#ffcc66"/><rect x="224" y="96" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="188" y="108" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="200" y="108" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="212" y="108" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="224" y="108" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="188" y="120" width="8" height="8" rx="1" fill="#7fd6c2"/><rect x="200" y="120" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="212" y="120" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="224" y="120" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="188" y="132" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="200" y="132" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="212" y="132" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="224" y="132" width="8" height="8" rx="1" fill="#9b6bff"/><rect x="200" y="170" width="20" height="4" rx="2" fill="#c9a8ff"/>
+  <text x="24" y="218" font-family="Courier New,monospace" font-size="17" font-weight="bold" fill="#f1e6ff">Recolly</text>
+  <text x="24" y="240" font-family="Courier New,monospace" font-size="11" fill="#c9a8ff">FLUTTER · FASTAPI · AI · TEAM OF 3</text>
+  <text x="24" y="260" font-family="Courier New,monospace" font-size="11" fill="#e2d3ff">Student planner + AI + Google Calendar sync.</text>
+  <g font-family="Courier New,monospace" font-size="10" fill="#e2d3ff">
+    <rect x="24" y="270" width="60" height="18" rx="9" fill="none" stroke="#9b6bff"/><text x="54" y="283" text-anchor="middle">FLUTTER</text>
+    <rect x="90" y="270" width="48" height="18" rx="9" fill="none" stroke="#9b6bff"/><text x="114" y="283" text-anchor="middle">DART</text>
+    <rect x="144" y="270" width="64" height="18" rx="9" fill="none" stroke="#9b6bff"/><text x="176" y="283" text-anchor="middle">FASTAPI</text><rect x="214" y="270" width="96" height="18" rx="9" fill="none" stroke="#9b6bff"/><text x="262" y="283" text-anchor="middle">GOOGLE CAL</text>
+  </g>
+</svg>

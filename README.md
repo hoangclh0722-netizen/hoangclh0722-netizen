@@ -84,14 +84,36 @@ I enjoy turning ideas into smooth, fast and good-looking apps that run on both *
 
 <div align="center">
 
+<a href="https://github.com/Znoywho/Recolly">
+  <img src="./assets/project-recolly.svg" width="32%" alt="Recolly (team project)"/>
+</a>
 <a href="https://github.com/hoangclh0722-netizen/gogoal">
-  <img src="./assets/project-1.svg" width="48%" alt="GoGoal"/>
+  <img src="./assets/project-1.svg" width="32%" alt="GoGoal"/>
 </a>
 <a href="https://github.com/hoangclh0722-netizen/Networking-in-Flutter-Chuong12">
-  <img src="./assets/project-2.svg" width="48%" alt="Recipe Finder"/>
+  <img src="./assets/project-2.svg" width="32%" alt="Recipe Finder"/>
 </a>
 
 </div>
+
+<details>
+<summary><b>🌿 Recolly (team project) — My role & highlights</b></summary>
+
+Student schedule planner that balances study and rest. Team of 3, built for the *Mobile Programming* course at HCMC University of Transport.
+Repo owned by [Lê Thiên Hạo (@Znoywho)](https://github.com/Znoywho), together with [Nguyễn Vũ Hoàng (@Square-Z165)](https://github.com/Square-Z165).
+
+**Project stack:** Flutter · FastAPI · PostgreSQL · Docker · Qwen2.5 / PhoWhisper (AI) · Google Calendar API
+
+**My part (Flutter client):**
+- Flutter API client, DTOs and mock repositories (R06)
+- Week calendar screen with loading / empty / error states, edit class subjects (R28)
+- Todo list and create/edit form (R22, R23, R57)
+- Timetable import & scan flow: scanning, scan failed, scan result, edit subject (R13, R14, R62)
+- Google sign-in with saved login (R07)
+- Google Calendar connect sheet, event picker & push result screen, two-way sync with newest-edit conflict resolution (R32, R33, R46)
+- Voice input screen and todo screens from Figma (R41, R44)
+
+</details>
 
 <details>
 <summary><b>⚽ GoGoal — Features & technical highlights</b></summary>
